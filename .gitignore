@@ -1,0 +1,21 @@
+# Go build
+*.exe
+*.out
+*.test
+
+# Dependency directories
+vendor/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ไฟล์ตั้งค่าที่ใช้เก็บรหัสผ่าน
+.env
+
+# โฟลเดอร์ที่ติดตั้งแพ็คเกจจำนวนมาก
+node_modules
